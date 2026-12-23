@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Orbital: Prezident maktabiga tayyorlov, Toshkentda 4 ta filial</title>
+<meta name="description" content="Eng yaqin filialni toping, sinf va fanni belgilang, yozilish xabarini yuboring.">
+<meta name="theme-color" content="#fcc602">
+<link rel="icon" href="img/mark.webp">
+<link rel="preload" href="fonts/geologica-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script async src="https://telegram.org/js/telegram-web-app.js" onload="window.tgInit&&tgInit()"></script>
+<style>
+@font-face {
+  font-family: 'Geologica';
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url(fonts/geologica-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Geologica';
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url(fonts/geologica-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Geologica';
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url(fonts/geologica-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root{--yellow:#fcc602;--navy:#14203c;--ink2:#48536e;--blue:#1a4bb8;--orange:#cf4511;--green:#1f7a3f;--drop:#c3d2ee;--drop2:#e6edf9;--paper:#fff;
+--safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.5 Geologica,system-ui,sans-serif;color:var(--navy);background:var(--yellow);overflow-x:hidden}
+h1,h2,h3,p,dl,dd,ul,ol,fieldset,figure{margin:0;padding:0;border:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-variation-settings:"SHRP" 100;text-wrap:balance;letter-spacing:-.025em;line-height:1.06}
+h1{font-size:clamp(2.05rem,3.9vw,3.5rem);font-weight:800}
+h2{font-size:clamp(1.8rem,3.4vw,2.9rem);font-weight:800}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{width:min(1240px,100% - 32px);margin-inline:auto}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+[hidden]{display:none!important}
+
+/* header */
+.top{display:flex;align-items:center;gap:12px;padding:calc(10px + var(--safe-t)) 0 10px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.35rem;letter-spacing:-.03em;text-decoration:none;margin-right:auto;min-height:44px}
+.logo img{width:62px;height:auto}
+.top .tel{font-weight:600;text-decoration:none;min-height:44px;display:none;align-items:center}
+.lang{display:flex;border:2px solid var(--navy);border-radius:24px;overflow:hidden}
+.lang button{border:0;background:none;min-width:46px;height:44px;font-weight:600;font-size:.95rem}
+.lang button[aria-pressed=true]{background:var(--navy);color:#fff}
+.lang button:focus-visible{outline-offset:-5px}
+
+/* hero: Sergeli wall */
+.hero{position:relative;padding-bottom:48px;overflow:hidden}
+.tape{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero>.wrap{position:relative}
+.intro{padding:14px 0 22px;display:grid;gap:12px}
+.intro p{max-width:46ch;font-size:1.06rem}
+
+/* the sheet */
+.sheet{position:relative;background:var(--paper);padding:30px 18px 30px 30px}
+.sheet::before{content:"";position:absolute;left:9px;top:12px;bottom:12px;width:9px;background:linear-gradient(#14203c 5px,transparent 5px) 0 0/100% 24px round}
+.q{font-size:1.28rem;font-weight:700;line-height:1.2;letter-spacing:-.015em;display:flex;gap:.45em}
+.hint{color:var(--ink2);font-size:.95rem;margin-top:4px}
+.map{position:relative;margin:14px 0 0;border:2px solid var(--drop);aspect-ratio:1000/1049;overflow:hidden;background:#fff;cursor:crosshair;user-select:none;-webkit-user-select:none}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.m-ring{fill:none;stroke:var(--drop2);stroke-width:16;stroke-linejoin:round}
+.m-canal{fill:none;stroke:#d5e9f7;stroke-width:5}
+.m-metro{fill:none;stroke:#a9bce0;stroke-width:5;stroke-linejoin:round}
+.m-st{fill:#fff;stroke:#a9bce0;stroke-width:3}
+.orb{fill:none;stroke:var(--navy);stroke-width:1.4;stroke-dasharray:3 6;vector-effect:non-scaling-stroke;opacity:.45}
+.orb.near{stroke:var(--orange);stroke-width:3.5;stroke-dasharray:none;opacity:1}
+.lab{position:absolute;font-size:11px;line-height:1.1;color:#566387;transform:translate(8px,-50%);pointer-events:none;white-space:nowrap}
+.lab.l{transform:translate(calc(-100% - 8px),-50%)}
+.pin{position:absolute;width:44px;height:44px;margin:-22px;border:0;background:none;padding:0;display:grid;place-items:center;z-index:2}
+.pin i,.b{font-style:normal;display:grid;place-items:center;border-radius:50%;border:2px solid var(--navy);background:#fff;font-weight:700;flex:none;position:relative;overflow:hidden}
+.pin i{width:32px;height:32px;font-size:.95rem}
+.pin b{position:absolute;top:50%;left:40px;transform:translateY(-50%);font-size:13px;font-weight:700;background:#fff;padding:1px 4px;white-space:nowrap}
+.pin.u b{left:50%;top:-1px;transform:translate(-50%,-50%)}
+.pin.near i{background:var(--yellow)}
+.pin[aria-pressed=true] i{background:var(--navy);color:#fff}
+.home{position:absolute;width:56px;height:56px;margin:-28px;z-index:3;border:0;background:none;padding:0;touch-action:none;cursor:grab;display:grid;place-items:center}
+.home:active{cursor:grabbing}
+.home span{width:42px;height:42px;border-radius:50%;background:var(--orange);display:grid;place-items:center;border:3px solid #fff;box-shadow:0 2px 0 #14203c40}
+.home:active span{transform:scale(1.12)}
+.home svg{position:static;width:22px;height:22px}
+.under{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 14px}
+.linkb{border:0;background:none;padding:0;min-height:44px;font-weight:600;color:var(--blue);text-decoration:underline;text-underline-offset:4px;text-align:left}
+.geo{font-size:.9rem;color:var(--ink2)}
+.osm{position:absolute;right:0;bottom:0;font-size:11px;color:var(--ink2);background:#fff;padding:5px 7px;line-height:1.3;z-index:1}
+
+/* bubbles */
+.opt{display:flex;align-items:center;gap:12px;min-height:52px;width:100%;cursor:pointer;position:relative;padding:5px 0}
+.opt input,.gr input{position:absolute;opacity:0;width:100%;height:100%;inset:0;margin:0;cursor:pointer}
+.b{width:34px;height:34px;font-size:.95rem}
+.b::before{content:"";position:absolute;inset:-1px;border-radius:50%;background:var(--navy);transform:scale(0);transition:transform .16s ease-out}
+.b>span{position:relative}
+input:checked+.b::before{transform:scale(1)}
+input:checked+.b{color:#fff}
+input:focus-visible+.b{outline:3px solid var(--blue);outline-offset:3px}
+.opt:hover .b,.gr label:hover .b{border-color:var(--blue)}
+.opt .t{flex:1;line-height:1.25;min-width:0}
+.opt .t b{display:block;font-weight:700}
+.opt .t small{font-size:.88rem;color:var(--ink2);display:block}
+.km{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;line-height:1.15;white-space:nowrap}
+.km small{display:block;font-weight:700;font-size:.8rem;color:#b93c0d}
+#branches .opt+.opt{border-top:1px solid var(--drop)}
+.gr{display:flex;gap:8px;margin-top:12px;justify-content:space-between;max-width:380px}
+.gr label{position:relative;display:grid;place-items:center;width:54px;height:54px}
+.gr .b{width:50px;height:50px;font-size:1.2rem}
+.note{margin-top:10px;font-size:.95rem;color:var(--navy);border-left:4px solid var(--yellow);padding-left:12px;min-height:1.5em}
+.note:empty{display:none}
+.block{margin-top:30px}
+.name{display:block;margin-top:26px}
+.name span{font-weight:600;font-size:1rem}
+.name input{width:100%;height:50px;border:2px solid var(--navy);background:#fff;padding:0 12px;margin-top:6px;font-size:17px;border-radius:0}
+.name input::placeholder{color:#6a7390}
+.msg{margin-top:24px;background:var(--drop2);padding:16px 18px;white-space:pre-wrap;font-size:.97rem;overflow-wrap:anywhere}
+.msgh{font-weight:700;margin-bottom:6px;display:block}
+.acts{display:grid;gap:10px;margin-top:14px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:8px 20px;background:var(--navy);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--navy);border-radius:28px;text-align:center;line-height:1.2}
+.btn:hover{background:var(--blue);border-color:var(--blue)}
+.btn.alt{background:none;color:var(--navy)}
+.btn.alt:hover{background:var(--drop2);border-color:var(--navy)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.two .btn{padding:8px 10px}
+.priv{font-size:.88rem;color:var(--ink2);margin-top:12px}
+
+/* branches */
+.sec{padding:64px 0}
+.white{background:#fff}
+.lead{max-width:58ch;margin-top:12px}
+.bl{display:grid;gap:44px;margin-top:32px}
+.br{display:grid;grid-template-rows:auto 1fr}
+.wall{position:relative;height:190px;overflow:hidden;background:var(--yellow)}
+.wall img,.wall svg{width:100%;height:100%;object-fit:cover;object-position:0 50%}
+.br .b{position:absolute;left:16px;bottom:14px;width:60px;height:60px;font-size:1.7rem;font-weight:800;border-width:3px}
+.br h3{font-size:1.65rem;font-weight:800;margin-top:16px}
+.br address{font-style:normal;margin-top:6px}
+.br .lm{color:var(--ink2)}
+.br .ph{display:inline-flex;align-items:center;min-height:48px;font-size:1.45rem;font-weight:700;text-decoration:none;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.br .ph:hover{color:var(--blue)}
+.row{display:flex;flex-wrap:wrap;gap:0 22px;align-items:center}
+.row a{min-height:44px;display:inline-flex;align-items:center;font-weight:600;color:var(--blue);text-underline-offset:4px}
+.br .btn{margin-top:10px;width:100%}
+
+/* tasks : Gorkiy wall */
+.tasks{position:relative;background:var(--blue);overflow:hidden}
+.tasks>.wrap{position:relative}
+.tasks .sheet{padding-bottom:26px}
+.tgrid{display:grid;gap:30px;margin-top:26px}
+.task .q{font-size:1.12rem;font-weight:600;line-height:1.35}
+.ans{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.ans button{border:0;background:none;display:grid;justify-items:center;gap:4px;padding:4px 0;min-height:76px;font-weight:600}
+.ans .b{width:42px;height:42px}
+.ans .ok .b::before{background:var(--green);transform:scale(1)}
+.ans .no .b::before{background:var(--orange);transform:scale(1)}
+.ans .ok .b,.ans .no .b{color:#fff}
+.ans button:disabled{cursor:default;color:inherit}
+.why{margin-top:8px;font-size:.96rem;min-height:1.5em}
+.why.g{color:#17632f}.why.r{color:#a8360a}
+.res{margin-top:16px;padding-top:18px;border-top:2px solid var(--drop);display:grid;gap:12px}
+.src{font-size:.88rem;color:var(--ink2);margin-top:14px}
+
+/* contests */
+.cg{display:grid;gap:48px;margin-top:34px}
+.cg h3{font-size:1.5rem;font-weight:800}
+.cg h3+p{margin-top:6px}
+.dots{margin-top:16px;display:grid;gap:12px}
+.dots li{display:grid;grid-template-columns:minmax(0,1fr) 206px;gap:12px;align-items:start}
+.dots p{font-weight:600;font-size:.98rem;line-height:1.25}.dots p span{display:block}
+.dots .d{display:flex;flex-wrap:wrap;gap:5px}
+.dots i{width:16px;height:16px;border-radius:50%;border:2px solid currentColor}
+.dots .f i{background:currentColor}
+.prize{margin-top:16px;font-weight:600}
+.super img{width:100%;height:auto;margin-bottom:18px}
+.dates{margin-top:44px;border-top:2px solid var(--navy);padding-top:18px}
+.dates ol{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;margin-top:14px}
+.dates li{line-height:1.25}
+.dates time{display:block;font-weight:800;font-size:1.2rem}
+.exam{margin-top:40px;background:var(--yellow);padding:22px 20px}
+.exam h3{font-size:1.4rem;font-weight:800}
+.exam a{display:inline-block;padding:10px 0;margin:-10px 0}
+.exam p{margin-top:8px;max-width:66ch}
+
+/* footer: Gorkiy ceiling */
+footer{position:relative;background:var(--navy);color:#fff;overflow:hidden;padding:56px 0 calc(110px + var(--safe-b))}
+footer>.wrap{position:relative;display:grid;gap:30px}
+footer .big{font-size:clamp(2rem,6.4vw,4.6rem);font-weight:800;letter-spacing:-.03em;text-decoration:none;line-height:1.1;display:inline-block;padding:8px 0;font-variation-settings:"SHRP" 100;font-variant-numeric:tabular-nums}
+footer .row a{color:var(--yellow)}
+footer :focus-visible{outline-color:var(--yellow)}
+.demo{font-size:.92rem;color:#c9d2e6;max-width:70ch;display:grid;gap:8px}
+.demo strong{color:#fff}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:2px solid var(--navy);padding:8px 16px calc(8px + var(--safe-b));display:grid;grid-template-columns:auto 1fr;gap:10px;transform:translateY(110%);visibility:hidden;transition:transform .2s ease-out,visibility .2s}
+.bar.on{transform:none;visibility:visible}
+.bar .btn{min-height:48px}
+
+@media (min-width:700px){
+ .bl{grid-template-columns:1fr 1fr;gap:52px 32px}
+ .wall{height:230px}
+ .dates ol{grid-template-columns:repeat(3,1fr)}
+ .acts{grid-template-columns:1fr}
+}
+@media (min-width:980px){
+ .top .tel{display:flex;margin-right:10px}
+ .top{padding-top:16px}
+ .intro{grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:end;gap:56px;padding:18px 0 28px}
+ .hero{padding-bottom:72px}
+ .sheet{padding:36px 40px 36px 54px}
+ .sheet::before{left:18px;width:13px;top:18px;bottom:18px}
+ .form{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:0 52px}
+ .q{font-size:1.4rem}
+ #branches{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}
+ #branches .opt+.opt{border-top:0}
+ #branches .opt:nth-child(n+3){border-top:1px solid var(--drop)}
+ #subj{display:grid;grid-template-columns:1fr 1fr;column-gap:20px}
+ .block:first-child{margin-top:0}
+ .sec{padding:96px 0}
+ .wall{height:270px}
+ .br .btn{width:auto;justify-self:start}
+ .foot2{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+ .tgrid{grid-template-columns:repeat(3,1fr);gap:40px}
+ .task{display:flex;flex-direction:column}
+ .task .q{flex:1}
+ .why{min-height:3em}
+ .cg{grid-template-columns:1fr 1fr 1fr;gap:44px}
+ .dates ol{grid-template-columns:repeat(6,1fr)}
+ .exam{padding:30px 34px;display:grid;grid-template-columns:1fr 2fr;gap:30px;align-items:start}
+ .exam p:first-child{margin-top:0}
+ .bar{display:none}
+ footer{padding-bottom:56px}
+ .res{grid-template-columns:1fr auto;align-items:center}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+<svg class="tape" viewBox="0 0 1440 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#fff" stroke-width="13" opacity=".8"><path d="M790 -20 845 340M1385 -20 1460 330M1460 170 1330 420M-20 560 160 1020M-20 760 520 1020M1460 640 1240 1020"/></g></svg>
+<div class="wrap">
+ <div class="top">
+  <a class="logo" href="#top" data-a="home"><img src="img/mark.webp" width="251" height="124" alt="">Orbital</a>
+  <a class="tel" href="tel:+998930004500">+998 93 000 45 00</a>
+  <div class="lang" role="group" aria-label="Til / Язык"><button type="button" data-l="uz" lang="uz" aria-label="O‘zbekcha">UZ</button><button type="button" data-l="ru" lang="ru" aria-label="Русский">RU</button></div>
+ </div>
+ <div class="intro">
+  <h1 data-i="h1">Prezident maktabiga tayyorlov. Qaysi filial uyingizga yaqin?</h1>
+  <p data-i="sub">Toshkentda 4 ta filial, 2–6-sinf o‘quvchilari uchun. Uchta savolga belgi qo‘ying, yozilish xabari o‘zi tayyor bo‘ladi.</p>
+ </div>
+ <form class="sheet form" id="form" autocomplete="off">
+  <div>
+   <h2 class="q"><span>1.</span><span data-i="q1">Uyingiz qayerda?</span></h2>
+   <p class="hint" data-i="q1h">Uychani suring yoki xaritaning kerakli joyini bosing.</p>
+   <div class="map" id="map">
+    <svg viewBox="0 0 1000 1049" aria-hidden="true"><path class="m-ring" d="M238 878L217 876L187 883L134 863L115 832L94 754L41 703L29 679L27 611L38 562L50 435L95 305L104 219L122 182L364 -24L390 -34L468 -30L486 -26L562 36L580 44L645 44L687 38L706 41L715 50L738 118L792 173M600 46L565 38L483 -28L394 -34L377 -32L362 -24L136 166L119 184L108 204L100 243L95 302L50 436L37 562L26 611L29 681L40 704L93 754L115 833L133 863L187 884L217 877L239 878M791 172L738 117L715 50L709 41L686 37L600 44"/><path class="m-ring" d="M222 593L348 699L394 674L432 669L462 652L486 653L509 639L572 541L623 500L632 465L664 435L684 396L697 340L683 307L620 318L573 312L464 234L429 235L315 223L213 356L219 591L349 700L393 675L431 670L462 653L485 655L509 640L572 542L624 500L633 465L664 436L682 403L698 340L685 305L620 317L573 312L465 233L430 234L315 222L212 356L219 591"/><path class="m-canal" d="M1241 -40L1176 -16L1153 -22L1144 -11L1091 10L1065 16L1045 30L1044 23L1038 27L1035 22L1013 20L1015 7L1010 -5L996 -19L961 -13L953 -7L918 -5L904 17L905 29L895 36L902 58L899 69L869 79L818 68L792 112L784 112L766 134L759 155L749 155L749 165L732 175L733 191L708 196L694 231L677 237L665 250L638 237L611 240L614 230L606 229L600 238L596 236L591 248L577 252L567 266L561 265L556 279L538 293L531 330L524 336L523 352L493 424L482 426L473 442L463 439L454 450L431 458L423 465L400 465L399 488L393 503L347 533L340 551L319 561L314 576L316 591L304 606L296 608L279 624L266 644L244 666L244 673L228 703L223 703L218 711L211 707L202 709L190 720L182 734L190 743L134 788M337 386L312 403L311 408L290 416L277 436L260 443L251 437L234 446L223 461L208 470L191 471L188 480L177 491L163 493L106 529L94 531L82 542L78 556L48 569L41 577L40 587L34 593L23 591L4 608L-0 622L-34 655L-59 666L-60 727L-81 755L-93 809L-111 826L-116 816L-111 794L-115 775L-100 760L-100 741L-80 726L-72 700L-81 683L-67 665L-59 666M473 442L454 463L449 478L408 504L406 516L391 533L390 552L380 564L378 590L360 600L344 619L314 678L313 690L296 726L303 744M100 819L101 824L95 827L65 836L44 833L15 860L-9 842L-46 839L-83 823L-109 832L-115 829L-111 826M1242 384L1200 415L1187 431L1166 439L1142 474L1091 520L998 622L983 632L982 642L946 692L900 718L877 754L822 793L802 817L714 858L698 877L675 882L661 897L636 903L615 917L552 1001L513 1020L479 1048L347 1200L325 1211L305 1230L295 1231L267 1269L262 1287L242 1300L221 1335L196 1343L178 1362L157 1375L146 1387L141 1403L121 1419L117 1438L99 1459L100 1473L92 1484L98 1503L90 1510L71 1514L62 1534L45 1547L29 1578L44 1606L14 1618L19 1642L-3 1655M382 710L372 729L352 730L324 742L343 727L361 725L376 711L386 709L387 683L401 676L393 665L392 656L415 652L427 654L435 647L470 646L480 634L506 632L524 606L532 602L531 592L541 573L558 564L557 559L567 549L575 530L605 511L605 487L629 456L624 435L635 433L649 422L654 427L663 423L659 404L667 397L661 387L663 372L674 366L675 354L686 352L690 322L706 313L709 302L703 285L715 272L716 260L729 240L741 235L743 217L766 195L814 111L820 95L819 79L830 70M324 742L303 744L300 767L270 785L268 797L259 795L251 809L245 808L247 820L239 827L243 835L232 841L232 848L217 859L214 876L204 883L207 889L192 895L196 902L186 902L190 912L184 912L183 922L194 933L191 938L182 938L182 954L186 961L182 961L171 985L161 989L153 984L150 988"/><path class="m-metro" d="M317 989L220 809L220 779L232 755L225 735L226 706L251 644L270 611L363 502L403 438L433 398L447 394L495 399L537 415L552 428L562 429L645 380L653 377L674 377L726 356L759 350M267 246L260 275L364 354L382 355L416 342L430 342L440 344L457 356L459 362L453 428L455 446L466 454L484 457L509 467L560 531L569 535L581 535L625 497L646 492L678 499L733 526M624 74L613 125L595 154L596 176L578 296L573 350L564 402L568 410L584 426L586 438L572 459L522 505M328 993L500 897L514 880L548 794L556 786L689 786L703 793L725 817L735 823L744 824L772 814L793 789L830 773L859 750L903 665L901 658L888 638L877 555L874 545L847 508L812 483L798 485L785 498L769 507L731 519"/><g id="sts"></g><g id="orbs"></g></svg>
+    <button type="button" class="home" id="home" data-a="drag"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10"/></svg></span></button>
+    <a class="osm" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>
+   </div>
+   <div class="under"><button type="button" class="linkb" id="geo" data-i="geo">Joylashuvimni aniqlash</button></div>
+   <p class="geo" id="geomsg" role="status"></p>
+   <fieldset><legend class="vh" data-i="bleg">Filialni tanlang</legend><div id="branches"></div></fieldset>
+   <p class="hint" data-i="air">Masofa to‘g‘ri chiziq bo‘yicha, taxminan.</p>
+  </div>
+  <div>
+   <fieldset class="block"><legend class="q"><span>2.</span><span data-i="q2">Farzandingiz nechanchi sinfda?</span></legend><div class="gr" id="grades"></div><p class="note" id="gnote" role="status"></p></fieldset>
+   <fieldset class="block"><legend class="q"><span>3.</span><span data-i="q3">Qaysi fanlar kerak?</span></legend><div id="subj" style="margin-top:8px"></div></fieldset>
+   <label class="name"><span data-i="nm">Ismingiz (ixtiyoriy)</span><input id="nm" type="text" maxlength="40" data-p="nmp" placeholder="Masalan, Dilnoza"></label>
+   <div class="msg"><span class="msgh" data-i="mh">Tayyor xabar</span><span id="msg"></span></div>
+   <div class="acts">
+    <a class="btn" id="send" href="https://t.me/Orbital_admins" target="_blank" rel="noopener" data-i="send">Telegramda yuborish</a>
+    <div class="two"><a class="btn alt" href="tel:+998930004500" data-i="call">Qo‘ng‘iroq qilish</a><button type="button" class="btn alt" id="copy" data-i="copy">Matnni nusxalash</button></div>
+   </div>
+   <p class="priv" data-i="priv">Sayt hech narsani saqlamaydi. Ma’lumot faqat siz yuborgan xabarda bo‘ladi.</p>
+  </div>
+ </form>
+</div>
+</header>
+<main>
+<section class="sec white" id="filiallar"><div class="wrap">
+ <h2 data-i="bh">To‘rtta filial: manzil, mo‘ljal, telefon</h2>
+ <p class="lead" data-i="bp">Yunusobod filiali 2026-yil dekabrda ochildi. Qolgan uch filialning suratlarida o‘z devorlari, adashmaysiz.</p>
+ <div class="bl" id="bl"></div>
+</div></section>
+<section class="sec tasks" id="masalalar">
+<svg class="tape" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="#fff"><path d="M20 250 82 470 20 640ZM1420 120 1362 330 1420 480Z"/></g><g stroke="#fff" stroke-width="11"><path d="M-20 200 300 -20M-20 690 180 920M1460 60 1300 -20M1460 540 1140 920"/></g></svg>
+<div class="wrap"><div class="sheet">
+ <h2 data-i="th">Farzandingiz bilan 3 ta masala yechib ko‘ring</h2>
+ <div class="tgrid" id="tg"></div>
+ <div class="res" id="res" role="status"><p id="rest"></p><button type="button" class="btn" id="add" hidden></button></div>
+ <p class="src" data-i="src">Masalalar Orbital kanalida 2026-yil fevralda chiqqan Test-34 va Test-35 dan olingan.</p>
+</div></div></section>
+<section class="sec white" id="musobaqalar"><div class="wrap">
+ <h2 data-i="ch">Imtihon muhitiga oldindan o‘rganadi</h2>
+ <p class="lead" data-i="cp">Orbital o‘quvchilari orasida uch xil musobaqa o‘tkaziladi. Quyida har bir doira bitta savol.</p>
+ <div class="cg">
+  <div class="super"><img src="img/desk.webp" width="600" height="265" loading="lazy" data-alt="altdesk" alt="Partada Orbital kepkasi va javoblar varaqasi"><h3>Super olimpiada</h3><p data-i="c1">Barcha sinflar uchun. Har kim o‘z filialida qatnashadi.</p><p class="prize" data-i="c1p">Filial g‘olibiga 500 000 so‘m, ikki g‘olib bo‘lsa teng bo‘linadi (2026-yil dekabr).</p></div>
+  <div><h3>Orbital Ligasi</h3><p data-i="c2">2–3-sinflar uchun, Chilonzor filialida.</p><ul class="dots" id="d2"></ul><p class="prize" data-i="c2p">Oltin medal egalariga 500 000 so‘mdan (2026-yil noyabr).</p></div>
+  <div><h3>Orbital Olimpiadasi</h3><p data-i="c3">4-sinflar uchun, Chilonzor filialida.</p><ul class="dots" id="d3"></ul><p class="prize" data-i="c3p">Oltin medal egalariga 1 000 000 so‘mdan (2026-yil noyabr).</p></div>
+ </div>
+ <div class="dates"><h3 data-i="dh">2026-yil kuzida bo‘lib o‘tganlari, hammasi yakshanba</h3><ol id="dl"></ol><p class="hint" style="margin-top:16px" data-i="dn">Keyingi sanani filialdan so‘rang.</p></div>
+ <div class="exam"><h3 data-i="eh">Prezident maktabi imtihoni</h3><div><p data-i="e1">2026-yilda 1-bosqich 25-iyunda, 2-bosqich 17-iyulda bo‘ldi. Imtihonga 4-sinf o‘quvchilari kiradi.</p><p><span data-i="e2">Yangi mavsum sanalari va onlayn ariza:</span> <a href="https://ariza.piima.uz" target="_blank" rel="noopener">ariza.piima.uz</a></p></div></div>
+</div></section>
+</main>
+<footer id="aloqa">
+<svg class="tape" viewBox="0 0 1440 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#fff" stroke-width="7" opacity=".13"><path d="M-20 120 520 330 1460 60M520 330 430 720M900 212 1180 720M180 -20 250 225M1460 460 1040 466"/></g></svg>
+<div class="wrap">
+ <div><p data-i="fh">Yagona raqam, barcha filiallar uchun</p><a class="big" href="tel:+998930004500">+998 93 000 45 00</a><p data-i="fw">Dushanba–shanba, 9:00–19:00</p></div>
+ <div class="row"><a href="https://t.me/Orbital_admins" target="_blank" rel="noopener" data-i="f1">Adminga yozish</a><a href="https://t.me/Orbital_Education" target="_blank" rel="noopener" data-i="f2">Telegram kanal</a><a href="https://t.me/orbitallocation" target="_blank" rel="noopener" data-i="f3">Lokatsiyalar kanali</a></div>
+ <div class="demo"><p><strong data-i="dm">Bu Orbital uchun tayyorlangan namuna sayt, rasmiy sayt emas.</strong></p><p data-i="dm2">Ma’lumotlar Orbitalning ochiq Telegram kanallaridan olingan. Kurs narxi va guruh jadvalini filialdan so‘rang. Xarita ma’lumotlari: OpenStreetMap ishtirokchilari.</p></div>
+</div></footer>
+<div class="bar" id="bar"><a class="btn alt" href="tel:+998930004500" data-i="callb">Qo‘ng‘iroq</a><a class="btn" href="#form" data-i="goform">Filialga yozilish</a></div>
+<script>
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+var M={"W": 1000, "H": 1049, "S": 5324.359065760332, "K": 0.7512641335035112, "LA1": 41.392, "LO0": 69.14, "st": {"Novza": [334.5, 533.1], "Xalqlar doʻstligi": [412.4, 426.5], "Mirzo Ulugʻbek": [290.3, 585.5], "Chilonzor": [259.9, 626.4], "Milliy bogʻ": [382.7, 471.8], "G'afur G'ulom": [423.3, 341.4], "Chorsu": [387.3, 352.1], "Oybek": [536.2, 500.4], "Mingoʻrik": [537.6, 491.6], "Toshkent": [590.9, 525.6], "Beruniy": [264.8, 252.3], "Shahriston": [592.4, 207.0], "Mashinasozlar": [660.5, 495.2], "Tinchlik": [316.5, 317.9], "Abdulla Qodiriy": [567.0, 382.3], "Minor": [573.7, 346.7], "Bodomzor": [578.3, 291.9], "Hamid Olimjon": [623.0, 393.1], "Kosmonavtlar": [498.9, 462.4], "Buyuk Ipak Yoʻli": [754.2, 350.8], "Pushkin": [684.4, 373.0], "Amir Temur xiyoboni": [573.1, 422.4], "Yunus Rajabiy": [574.0, 415.9], "Alisher Navoiy": [457.2, 389.1], "Paxtakor": [460.4, 395.1], "Oʻzbekiston": [453.6, 426.2], "Olmazor": [224.4, 720.5], "Do'stlik": [729.0, 523.7], "Mustaqillik maydoni": [524.3, 410.3], "Yunusobod": [609.2, 134.0], "Turkiston": [624.1, 77.1], "Olmos": [881.3, 587.3], "Texnopark": [732.7, 518.4], "Yashnobod": [839.1, 502.7], "Tuzel": [864.7, 532.4], "Rohat": [899.0, 674.6], "Yangiobod": [874.9, 721.4], "Qo‘yliq": [748.0, 822.8], "Matonat": [673.3, 785.5], "Qiyot": [638.9, 785.5], "Choshtepa": [224.1, 818.6], "O‘zgarish": [255.9, 876.7], "Yangihayot": [296.1, 950.3], "Chinor": [315.8, 986.6], "Tolarik": [579.8, 785.3], "Xonobod": [521.7, 862.5], "Quruvchilar": [482.0, 907.1], "Qipchok": [325.6, 993.4], "Turon": [376.6, 965.4]}};
+var RU={
+h1:'Подготовка в Президентскую школу. Где ближайший филиал?',
+sub:'4 филиала в Ташкенте, для учеников 2–6 классов. Отметьте ответы на три вопроса, и сообщение для записи будет готово.',
+q1:'Где ваш дом?',q1h:'Передвиньте домик или нажмите на нужное место карты.',geo:'Определить моё местоположение',bleg:'Выберите филиал',air:'Расстояние по прямой, примерно.',
+q2:'В каком классе ваш ребёнок?',q3:'Какие предметы нужны?',nm:'Ваше имя (необязательно)',nmp:'Например, Дильноза',mh:'Готовое сообщение',send:'Отправить в Telegram',call:'Позвонить',copy:'Скопировать текст',
+priv:'Сайт ничего не сохраняет. Данные будут только в сообщении, которое отправите вы.',
+bh:'Четыре филиала: адрес, ориентир, телефон',bp:'Юнусабадский филиал открылся в декабре 2026 года. На фото остальных трёх их собственные стены, не ошибётесь.',
+th:'Решите с ребёнком 3 задачи',src:'Задачи взяты из Теста 34 и Теста 35, которые вышли в канале Orbital в феврале 2026 года. Перевод на русский наш.',
+ch:'К обстановке экзамена привыкают заранее',cp:'Среди учеников Orbital проводят три вида соревнований. Ниже каждый кружок означает один вопрос.',
+altdesk:'Кепка Orbital и бланк ответов на парте',
+c1:'Для всех классов. Каждый участвует в своём филиале.',c1p:'Победителю филиала 500 000 сумов, если победителей двое, сумма делится поровну (декабрь 2026).',
+c2:'Для 2–3 классов, в филиале Чиланзар.',c2p:'Золотым медалистам по 500 000 сумов (ноябрь 2026).',c3:'Для 4 классов, в филиале Чиланзар.',c3p:'Золотым медалистам по 1 000 000 сумов (ноябрь 2026).',
+dh:'Прошли осенью 2026 года, все по воскресеньям',dn:'Следующую дату уточняйте в филиале.',
+eh:'Экзамен в Президентскую школу',e1:'В 2026 году 1-й этап прошёл 25 июня, 2-й этап 17 июля. Сдают ученики 4 класса.',e2:'Даты нового сезона и онлайн-заявка:',
+fh:'Единый номер для всех филиалов',fw:'Понедельник–суббота, 9:00–19:00',f1:'Написать админу',f2:'Telegram-канал',f3:'Канал с локациями',
+dm:'Это демо-концепция для Orbital, не официальный сайт.',dm2:'Данные взяты из открытых Telegram-каналов Orbital. Стоимость курса и расписание групп уточняйте в филиале. Данные карты: участники OpenStreetMap.',
+callb:'Позвонить',goform:'Записаться в филиал'};
+var UZ={};$$('[data-i]').forEach(function(e){UZ[e.dataset.i]=e.textContent});UZ.nmp=$('#nm').placeholder;UZ.altdesk=$('[data-alt]').alt;
+var T={uz:{title:document.title,home:'Orbital, sahifa boshi',drag:'Uyingiz. Strelka tugmalari bilan suring',near:'eng yaqin',km:'km',
+ geoWait:'Aniqlanmoqda…',geoOk:'Joylashuv belgilandi.',geoNo:'Aniqlab bo‘lmadi. Uychani qo‘lda suring.',geoFar:'Siz xarita chegarasidan tashqaridasiz. Uychani qo‘lda suring.',
+ hi:'Assalomu alaykum! Orbitalga farzandimni yozdirmoqchiman.',fB:'Filial',fG:'Sinf',fS:'Fanlar',fN:'Ismim',gs:function(g){return g+'-sinf'},ask:'Guruh jadvali, narxi va bo‘sh joy haqida ma’lumot bering.',tr:function(n){return 'Saytdagi 3 ta masaladan '+n+' tasini birinchi urinishda yechdi.'},
+ copied:'Nusxalandi',copyNo:'Matnni belgilab nusxalang',pick:'Shu filialga yozilish',lm:'Mo‘ljal: ',newb:'2026-yil 16-dekabrda ishga tushdi',no:'Yana bir o‘ylab ko‘ring.',yes:'To‘g‘ri. ',left:function(n){return n==3?'Javob doirasini bosing, darrov tekshiriladi.':'Yana '+n+' ta masala qoldi.'},score:function(n){return n+' / 3 birinchi urinishda. '+(n==3?'Zo‘r natija!':'Orbitalda shunday masalalar bilan ishlanadi.')},add:'Natijani xabarga qo‘shish',added:'Xabarga qo‘shildi. Formaga o‘tish',gm:'Google xarita',ym:'Yandex xarita',
+ g:{2:'2–3-sinflar uchun Orbital Ligasi o‘tkaziladi.',4:'Prezident maktabi imtihoniga aynan 4-sinf o‘quvchilari kiradi. 2026-yilda 1-bosqich 25-iyunda bo‘lgan.',5:'Ixtisoslashtirilgan maktablarga tayyorlov haqida so‘rang.'}},
+ru:{title:'Orbital: подготовка в Президентскую школу, 4 филиала в Ташкенте',home:'Orbital, к началу страницы',drag:'Ваш дом. Двигайте стрелками',near:'ближе всего',km:'км',
+ geoWait:'Определяем…',geoOk:'Местоположение отмечено.',geoNo:'Не удалось определить. Передвиньте домик вручную.',geoFar:'Вы за пределами карты. Передвиньте домик вручную.',
+ hi:'Здравствуйте! Хочу записать ребёнка в Orbital.',fB:'Филиал',fG:'Класс',fS:'Предметы',fN:'Меня зовут',gs:function(g){return g+' класс'},ask:'Подскажите, пожалуйста, расписание групп, стоимость и есть ли места.',tr:function(n){return 'Из 3 задач на сайте с первой попытки решено: '+n+'.'},
+ copied:'Скопировано',copyNo:'Выделите текст и скопируйте',pick:'Записаться в этот филиал',lm:'Ориентир: ',newb:'Открылся 16 декабря 2026 года',no:'Подумайте ещё раз.',yes:'Верно. ',left:function(n){return n==3?'Нажмите на кружок с ответом, проверим сразу.':n==1?'Осталась ещё 1 задача.':'Осталось ещё '+n+' задачи.'},score:function(n){return n+' / 3 с первой попытки. '+(n==3?'Отличный результат!':'В Orbital работают с такими задачами.')},add:'Добавить результат в сообщение',added:'Добавлено. Перейти к форме',gm:'Google Карты',ym:'Яндекс Карты',
+ g:{2:'Для 2–3 классов проводят Orbital Ligasi.',4:'Экзамен в Президентскую школу сдают именно ученики 4 класса. В 2026 году 1-й этап прошёл 25 июня.',5:'Спросите о подготовке в специализированные школы.'}}};
+T.uz.g[3]=T.uz.g[2];T.ru.g[3]=T.ru.g[2];T.uz.g[6]=T.uz.g[5];T.ru.g[6]=T.ru.g[5];
+var B=[
+{k:'A',la:41.36875,lo:69.293779,uz:'Yunusobod',ru:'Юнусабад',ad:{uz:'Ahmad Donish ko‘chasi 2/2',ru:'улица Ахмада Дониша, 2/2'},lm:{uz:'Megaplanet ro‘parasi, Ahmad Donish bozorchasi yonida',ru:'напротив Megaplanet, рядом с рынком Ахмада Дониша'},t:'+998 90 810 45 00',img:null,side:''},
+{k:'B',la:41.328144,lo:69.326062,uz:'Maksim Gorkiy',ru:'Максим Горький',ad:{uz:'Mirzo Ulug‘bek tumani, Sayram ko‘chasi 39A',ru:'Мирзо-Улугбекский район, улица Сайрам, 39A'},lm:{uz:'Maksim Gorkiy metrosi yonida',ru:'рядом с метро «Максим Горький»'},t:'+998 93 000 45 00',img:['gorkiy',800,236],alt:{uz:'Maksim Gorkiy filialidagi ko‘k-oq devorli sinfxona',ru:'Класс с сине-белыми стенами в филиале Максим Горький'},side:'u'},
+{k:'C',la:41.285701,lo:69.186085,uz:'Chilonzor',ru:'Чиланзар',ad:{uz:'Oazis savdo markazi, 3-qavat',ru:'ТЦ Oazis, 3 этаж'},lm:{uz:'Farhod bozori ro‘parasida',ru:'напротив Фархадского рынка'},t:'+998 93 000 45 00',img:['chilonzor',600,308],alt:{uz:'Chilonzor filialining sariq devori va qabulxonasi',ru:'Жёлтая стена и приёмная филиала Чиланзар'},side:''},
+{k:'D',la:41.222025,lo:69.22209,uz:'Sergeli',ru:'Сергели',ad:{uz:'Aniq joyi xarita havolasida',ru:'Точное место по ссылке на карту'},lm:{uz:'Jiz-Biz restorani yonida',ru:'рядом с рестораном «Жиз‑Биз»'},t:'+998 93 000 45 00',img:['sergeli',450,292],alt:{uz:'Sergeli filialidagi oq chiziqli sariq devor',ru:'Жёлтая стена с белыми линиями в филиале Сергели'},side:''}];
+var S=[{uz:'Matematika',ru:'Математика'},{uz:'Ingliz tili',ru:'Английский язык'},{uz:'Mantiq',ru:'Логика'},{uz:'Tanqidiy fikrlash',ru:'Критическое мышление'},{uz:'Muammoli masalalar',ru:'Проблемные задачи'}];
+var ST=[['Chorsu','Чорсу','l'],['Amir Temur xiyoboni','Сквер Амира Темура',''],['Beruniy','Беруни','l'],['Olmazor','Олмазор',''],["Do'stlik",'Дустлик',''],['Qo‘yliq','Куйлюк',''],['Chinor','Чинор','l']];
+var Q=[
+{q:{uz:'Bir sonni 5 marta oshirib, keyin 10 ga kamaytirilsa, natija 40 bo‘ldi. Dastlabki sonni toping.',ru:'Число увеличили в 5 раз, затем уменьшили на 10 и получили 40. Найдите исходное число.'},a:['8','10','12','14'],r:1,w:{uz:'40 + 10 = 50, 50 : 5 = 10.',ru:'40 + 10 = 50, 50 : 5 = 10.'}},
+{q:{uz:'Agar 3 → 15, 4 → 24, 5 → 35 bo‘lsa, 6 → ?',ru:'Если 3 → 15, 4 → 24, 5 → 35, то 6 → ?'},a:['36','40','42','48'],r:3,w:{uz:'Son o‘zidan 2 ta katta songa ko‘paytiriladi: 6 × 8 = 48.',ru:'Число умножают на число, которое больше на 2: 6 × 8 = 48.'}},
+{q:{uz:'12 ishchi ishni 6 kunda tugatadi. 4 nafar ishchi shu ishni necha kunda tugatadi?',ru:'12 рабочих заканчивают работу за 6 дней. За сколько дней эту работу закончат 4 рабочих?'},a:['18','16','20','24'],r:0,w:{uz:'Ishchi 3 barobar kam, demak vaqt 3 barobar ko‘p: 6 × 3 = 18.',ru:'Рабочих в 3 раза меньше, значит времени нужно в 3 раза больше: 6 × 3 = 18.'}}];
+var D2=[['Matematika','Математика',15,'#1a4bb8',1],['Mantiq','Логика',10,'#14203c',0],['Ingliz tili','Английский язык',25,'#1f7a3f',1]],
+ D3=[['Muammoli masala','Проблемные задачи',24,'#1a4bb8',1],['Tanqidiy fikrlash','Критическое мышление',16,'#14203c',0],['Grammatika','Грамматика',20,'#1f7a3f',1],['Reading','Чтение (Reading)',20,'#c2410c',0]];
+var DL=[['11-oktabr','11 октября','Super olimpiada'],['18-oktabr','18 октября','Orbital Ligasi'],['25-oktabr','25 октября','Orbital Olimpiadasi'],['15-noyabr','15 ноября','Super olimpiada'],['29-noyabr','29 ноября','Liga + Olimpiada'],['13-dekabr','13 декабря','Super olimpiada']];
+
+var L='uz';try{L=localStorage.getItem('orbital-lang')==='ru'?'ru':'uz'}catch(e){}
+var st={b:null,g:null,s:[],home:{x:0,y:0},near:1,tr:null},t=T[L];
+var P=function(la,lo){return {x:(lo-M.LO0)*M.K*M.S,y:(M.LA1-la)*M.S}},KM=111.32/M.S;
+B.forEach(function(b){b.p=P(b.la,b.lo)});
+var NS='http://www.w3.org/2000/svg';
+var map=$('#map'),home=$('#home'),orbs=$('#orbs');
+function el(h){var d=document.createElement('div');d.innerHTML=h;return d.firstElementChild}
+var pc=function(p){return 'left:'+(p.x/M.W*100)+'%;top:'+(p.y/M.H*100)+'%'};
+
+/* static builds */
+Object.keys(M.st).forEach(function(n){var c=document.createElementNS(NS,'circle');c.setAttribute('class','m-st');c.setAttribute('cx',M.st[n][0]);c.setAttribute('cy',M.st[n][1]);c.setAttribute('r',6);$('#sts').appendChild(c)});
+ST.forEach(function(s){if(M.st[s[0]]){var e=el('<span class="lab '+s[2]+'" style="'+pc({x:M.st[s[0]][0],y:M.st[s[0]][1]})+'"></span>');e._t={uz:s[0].replace("'",'‘'),ru:s[1]};map.insertBefore(e,home)}});
+B.forEach(function(b,i){
+ var c=document.createElementNS(NS,'circle');c.setAttribute('class','orb');orbs.appendChild(c);b.c=c;
+ b.pin=el('<button type="button" class="pin '+b.side+'" style="'+pc(b.p)+'"><i>'+b.k+'</i><b></b></button>');b.pin.onclick=function(e){e.stopPropagation();pick(i)};map.insertBefore(b.pin,home);
+ b.o=el('<label class="opt"><input type="radio" name="b" value="'+i+'"><span class="b"><span>'+b.k+'</span></span><span class="t"><b></b><small></small></span><span class="km"></span></label>');$('#branches').appendChild(b.o);
+ $('input',b.o).onchange=function(){pick(i)};
+ var wall=b.img?'<img src="img/'+b.img[0]+'.webp" width="'+b.img[1]+'" height="'+b.img[2]+'" loading="lazy" alt="">':'<svg viewBox="'+(b.p.x-190)+' '+(b.p.y-95)+' 380 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke-linejoin="round"><path stroke="#fff" stroke-width="13" d="'+$('.m-ring').getAttribute('d')+'"/><path stroke="#fff" stroke-width="6" d="'+$('.m-canal').getAttribute('d')+'"/><path stroke="#14203c" stroke-width="4" d="'+$('.m-metro').getAttribute('d')+'"/><circle cx="'+b.p.x+'" cy="'+b.p.y+'" r="22" stroke="#cf4511" stroke-width="4"/></g><circle cx="'+b.p.x+'" cy="'+b.p.y+'" r="8" fill="#cf4511"/></svg>';
+ b.a=el('<article class="br"><div class="wall">'+wall+'<span class="b"><span>'+b.k+'</span></span></div><div><h3></h3><address></address><p class="lm"></p><a class="ph" href="tel:'+b.t.replace(/ /g,'')+'">'+b.t+'</a><div class="row"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+b.la+','+b.lo+'"></a><a target="_blank" rel="noopener" href="https://yandex.uz/maps/?pt='+b.lo+','+b.la+'&z=17&l=map"></a></div><button type="button" class="btn alt"></button></div></article>');
+ $('.btn',b.a).onclick=function(){pick(i);go()};$('#bl').appendChild(b.a);
+});
+[2,3,4,5,6].forEach(function(g){var e=el('<label><input type="radio" name="g" value="'+g+'"><span class="b"><span>'+g+'</span></span></label>');$('input',e).onchange=function(){st.g=g;msg()};$('#grades').appendChild(e)});
+S.forEach(function(s,i){s.e=el('<label class="opt"><input type="checkbox"><span class="b"><span></span></span><span class="t"></span></label>');$('input',s.e).onchange=function(){s.on=this.checked;msg()};$('#subj').appendChild(s.e)});
+Q.forEach(function(q,n){q.e=el('<div class="task"><p class="q"><span>'+(n+1)+'.</span><span></span></p><div class="ans"></div><p class="why" role="status"></p></div>');
+ q.a.forEach(function(a,i){var b=el('<button type="button"><span class="b"><span>'+'ABCD'[i]+'</span></span>'+a+'</button>');b.onclick=function(){answer(q,i,b)};$('.ans',q.e).appendChild(b)});$('#tg').appendChild(q.e)});
+function dots(id,d){d.forEach(function(x){var e=el('<li style="color:'+x[3]+'"><p><span></span><span>'+x[2]+'</span></p><div class="d'+(x[4]?' f':'')+'" aria-hidden="true">'+Array(x[2]+1).join('<i></i>')+'</div></li>');e._x=x;$(id).appendChild(e)})}
+dots('#d2',D2);dots('#d3',D3);
+
+/* state */
+function setHome(x,y,auto){
+ st.home={x:Math.max(20,Math.min(M.W-20,x)),y:Math.max(20,Math.min(M.H-20,y))};
+ home.style.cssText=pc(st.home);var best=0;
+ B.forEach(function(b,i){b.r=Math.hypot(b.p.x-st.home.x,b.p.y-st.home.y);b.d=b.r*KM;if(b.d<B[best].d)best=i});
+ st.near=best;
+ B.forEach(function(b,i){b.c.setAttribute('cx',st.home.x);b.c.setAttribute('cy',st.home.y);b.c.setAttribute('r',b.r);b.c.setAttribute('class','orb'+(i==best?' near':''));b.pin.classList.toggle('near',i==best);
+  $('.km',b.o).innerHTML=b.d.toFixed(1).replace('.',',')+' '+t.km+(i==best?'<small>'+t.near+'</small>':'')});
+ if(!auto)pick(best);
+}
+function pick(i){st.b=i;B.forEach(function(b,j){$('input',b.o).checked=i==j;b.pin.setAttribute('aria-pressed',i==j)});msg()}
+function text(){
+ var a=[t.hi];
+ if(st.b!=null){var b=B[st.b];a.push(t.fB+': '+b[L]+(b.k=='D'?'':' ('+b.ad[L]+')'))}
+ if(st.g)a.push(t.fG+': '+t.gs(st.g));
+ var s=S.filter(function(x){return x.on}).map(function(x){return x[L]});if(s.length)a.push(t.fS+': '+s.join(', '));
+ var n=$('#nm').value.trim();if(n)a.push(t.fN+': '+n);
+ if(st.tr!=null)a.push(t.tr(st.tr));
+ a.push(t.ask);return a.join('\n')}
+function msg(){var m=text();$('#msg').textContent=m;$('#send').href='https://t.me/Orbital_admins?text='+encodeURIComponent(m);var n=st.g?t.g[st.g]:'';if($('#gnote').textContent!==nb(n))$('#gnote').textContent=nb(n)}
+function answer(q,i,b){
+ if(q.done)return;if(q.first==null)q.first=i==q.r;var w=$('.why',q.e);
+ b.className=i==q.r?'ok':'no';q.last=i==q.r;
+ if(i==q.r){q.done=true;$$('.ans button',q.e).forEach(function(x){x.disabled=true})}else b.disabled=true;
+ paint(q);score()}
+function paint(q){var w=$('.why',q.e);w.className='why'+(q.last==null?'':q.last?' g':' r');w.textContent=q.last==null?'':q.last?t.yes+q.w[L]:t.no}
+function score(){var l=Q.filter(function(q){return !q.done}).length,n=Q.filter(function(q){return q.first}).length,a=$('#add');
+ $('#rest').textContent=l?t.left(l):t.score(n);a.hidden=!!l;a.textContent=st.tr==null?t.add:t.added}
+$('#add').onclick=function(){if(st.tr==null){st.tr=Q.filter(function(q){return q.first}).length;msg();score()}else go()};
+function go(){$('#form').scrollIntoView({block:'start'})}
+
+/* language */
+function nb(s){return s.replace(/(\d)-(?=[a-zа-я])/gi,"$1\u2011")}
+function lang(l){
+ L=l;t=T[l];document.documentElement.lang=l;document.title=t.title;try{localStorage.setItem('orbital-lang',l)}catch(e){}
+ var d=l=='ru'?RU:UZ;$$('[data-i]').forEach(function(e){e.textContent=nb(d[e.dataset.i])});$('#nm').placeholder=d.nmp;$('[data-alt]').alt=d.altdesk;
+ $$('[data-a]').forEach(function(e){e.setAttribute('aria-label',t[e.dataset.a])});
+ $$('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l==l)});
+ $$('.lab').forEach(function(e){e.textContent=e._t[l]});
+ B.forEach(function(b){$('b',b.pin).textContent=b[l];$('.t b',b.o).textContent=b[l];$('.t small',b.o).textContent=nb(b.k=='D'?b.lm[l]:b.k=='B'?b.ad[l].split(', ').slice(1).join(', '):b.ad[l]);
+  $('h3',b.a).textContent=b[l];$('address',b.a).textContent=nb(b.ad[l]);$('.lm',b.a).textContent=t.lm+b.lm[l];if(b.alt)$('img',b.a).alt=b.alt[l];
+  var r=$$('.row a',b.a);r[0].textContent=t.gm;r[1].textContent=t.ym;$('.btn',b.a).textContent=t.pick;$('.btn',b.a).setAttribute('aria-label',t.pick+': '+b[l])});
+ S.forEach(function(s){$('.t',s.e).textContent=s[l]});
+ Q.forEach(function(q){$$('.q span',q.e)[1].textContent=q.q[l];paint(q)});
+ $$('.dots li').forEach(function(e){$('span',e).textContent=e._x[l=='ru'?1:0]});
+ $('#dl').innerHTML=DL.map(function(d){return '<li><time>'+d[l=='ru'?1:0]+'</time>'+d[2]+'</li>'}).join('');
+ $('#geomsg').textContent='';setHome(st.home.x,st.home.y,true);msg();score()}
+$$('.lang button').forEach(function(b){b.onclick=function(){lang(b.dataset.l)}});
+
+/* map input */
+function at(e){var r=map.getBoundingClientRect();return [(e.clientX-r.left)/r.width*M.W,(e.clientY-r.top)/r.height*M.H]}
+var drag=false;
+home.addEventListener('pointerdown',function(e){drag=true;home.setPointerCapture(e.pointerId);e.preventDefault();home.focus({preventScroll:true})});
+home.addEventListener('pointermove',function(e){if(drag){var p=at(e);setHome(p[0],p[1])}});
+['pointerup','pointercancel'].forEach(function(n){home.addEventListener(n,function(){drag=false})});
+home.addEventListener('click',function(e){e.stopPropagation()});
+home.addEventListener('keydown',function(e){var k={ArrowLeft:[-20,0],ArrowRight:[20,0],ArrowUp:[0,-20],ArrowDown:[0,20]}[e.key];if(k){e.preventDefault();setHome(st.home.x+k[0],st.home.y+k[1])}});
+map.addEventListener('click',function(e){if(e.target.closest('a'))return;var p=at(e);setHome(p[0],p[1])});
+$('#geo').onclick=function(){var g=$('#geomsg');if(!navigator.geolocation){g.textContent=t.geoNo;return}g.textContent=t.geoWait;
+ navigator.geolocation.getCurrentPosition(function(q){var p=P(q.coords.latitude,q.coords.longitude);if(p.x<0||p.y<0||p.x>M.W||p.y>M.H){g.textContent=t.geoFar;return}setHome(p.x,p.y);g.textContent=t.geoOk},function(){g.textContent=t.geoNo},{timeout:9000,maximumAge:6e5})};
+$('#nm').oninput=msg;$('#form').onsubmit=function(e){e.preventDefault()};
+$('#copy').onclick=function(){var b=this,m=text();function ok(y){b.textContent=y?t.copied:t.copyNo;setTimeout(function(){b.textContent=(L=='ru'?RU:UZ).copy},1800)}
+ function old(){var a=document.createElement('textarea');a.value=m;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();var y=false;try{y=document.execCommand('copy')}catch(e){}a.remove();ok(y)}
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(m).then(function(){ok(true)},old);else old()};
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){$('#bar').classList.toggle('on',!e[0].isIntersecting&&e[0].boundingClientRect.top<0)}).observe($('#form'));
+
+/* Telegram Mini App */
+window.tgInit=function(){var w=window.Telegram&&Telegram.WebApp;if(!w||(!w.initData&&(!w.platform||w.platform==='unknown')))return;
+ try{w.ready();w.expand();w.setHeaderColor&&w.setHeaderColor('#fcc602');w.setBackgroundColor&&w.setBackgroundColor('#fcc602')}catch(e){}
+ try{w.isVersionAtLeast&&w.isVersionAtLeast('7.7')&&w.disableVerticalSwipes()}catch(e){}
+ function safe(){var a=w.safeAreaInset||{},c=w.contentSafeAreaInset||{},r=document.documentElement.style;r.setProperty('--safe-t',((a.top||0)+(c.top||0))+'px');r.setProperty('--safe-b',(a.bottom||0)+'px')}
+ safe();try{w.onEvent('safeAreaChanged',safe);w.onEvent('contentSafeAreaChanged',safe)}catch(e){}
+ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="https://t.me/"]');if(a&&w.openTelegramLink){e.preventDefault();w.openTelegramLink(a.href)}})};
+tgInit();
+
+/* start: home in the centre, orbits open once */
+st.home={x:M.st['Amir Temur xiyoboni'][0]-70,y:M.st['Amir Temur xiyoboni'][1]+60};lang(L);
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&B[0].c.animate)B.forEach(function(b){b.c.style.transformOrigin=st.home.x+'px '+st.home.y+'px';var a=b.c.animate([{transform:'scale(.05)'},{transform:'scale(1)'}],{duration:500+b.d*60,easing:'cubic-bezier(.2,.8,.2,1)'});a.onfinish=function(){b.c.style.transformOrigin=''}});
+})();
+</script>
+</body></html>
